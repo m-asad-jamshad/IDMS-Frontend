@@ -3,8 +3,6 @@ import { ValidationError } from "../../../../packages/middleware/error-handler/i
 import crypto from "crypto";
 import redis from "../../../../packages/redis/index.js";
 import { sendEmail } from "./sendMail/index.js";
-import prisma from "../../../../packages/libs/prisma/index.js";
-import bcrypt from "bcryptjs";
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
